@@ -1,0 +1,121 @@
+# Paquetes para reproducir el escritorio Hyprland + Noctalia de este repositorio
+# en Arch Linux. NO se instalan automáticamente: install.sh solo copia los
+# dotfiles dentro de $HOME. Instálalos tú con pacman, por ejemplo:
+#
+#   sudo pacman -S --needed $(grep -v '^#' packages.txt | grep -v '^$' | grep -v '^aur:')
+#
+# Verificado contra los repositorios oficiales de Arch (core / extra) y AUR
+# en diciembre de 2026. Los nombres pueden cambiar con el tiempo.
+
+# ── Compositor y sesión Wayland (extra) ─────────────────────────────
+hyprland
+xdg-desktop-portal
+xdg-desktop-portal-hyprland
+xdg-desktop-portal-gtk
+
+# ── Shell de escritorio y barra ─────────────────────────────────────
+noctalia
+quickshell
+waybar
+dunst
+rofi
+kitty
+swaybg
+swaylock
+swayidle
+grim
+slurp
+wl-clipboard
+cliphist
+
+# ── Audio, red, energía y notificaciones ────────────────────────────
+pipewire
+pipewire-pulse
+wireplumber
+pavucontrol
+networkmanager
+network-manager-applet
+polkit-kde-agent
+dbus
+upower
+power-profiles-daemon
+lm_sensors
+libnotify
+playerctl
+brightnessctl
+jq
+
+# ── Temas, iconos, cursores y fuentes ───────────────────────────────
+adw-gtk-theme
+papirus-icon-theme
+breeze-cursors
+qt5ct
+qt6ct
+qt6-base
+ttf-jetbrains-mono-nerd
+ttf-nerd-fonts-symbols
+noto-fonts
+ttf-dejavu
+noto-fonts-emoji
+
+# ── Shell, terminal y utilidades ────────────────────────────────────
+zsh
+git
+starship
+zoxide
+eza
+fzf
+fd
+bat
+btop
+cava
+yazi
+neovim
+fastfetch
+
+# ── Herramientas del escritorio que en Arch ya están en extra ────────
+matugen
+opencode
+tauon-music-box
+
+# ── Aplicaciones usadas por atajos y asociaciones (opcionales pero
+#    presentes en el escritorio original) ───────────────────────────
+librewolf
+dolphin
+nsxiv
+okular
+mpv
+telegram-desktop
+
+# ── AUR (no están en los repositorios oficiales de Arch) ────────────
+# wlogout: menú de sesión/energía del atajo SUPER+ESC. Sin él, ese atajo
+# no funciona (puedes usar ~/.local/bin/power-menu con Rofi como alternativa).
+# aur:wlogout
+#
+# Opcionales (no son necesarios para que el escritorio se vea igual):
+#   AUR: spotify (atajo SUPER+M), vesktop-bin o vesktop (asociación discord),
+#        vscodium-bin (config en ~/.config/VSCodium).
+# aur:spotify
+# aur:vesktop-bin
+# aur:vscodium-bin
+#
+# Respaldo Sway (opcional, no necesario para Hyprland):
+#   dotfiles/.config/sway usa directivas de SwayFX. El paquete `sway` de
+#   Arch (extra) es Sway estándar; para usar esa config tal cual instala
+#   `swayfx` desde AUR (0.6.1-2) o adapta las directivas SwayFX.
+# aur:swayfx
+
+# ── Servicios de systemd (no los instala ni habilita install.sh) ─────
+# D-Bus y systemd-logind (loginctl) ya vienen con systemd; en Arch no se
+# usa elogind ni hacen falta paquetes de init alternativos.
+#
+# Sistema (como root, una sola vez):
+#   systemctl enable --now NetworkManager.service
+#   systemctl enable --now upower.service
+#   systemctl enable --now power-profiles-daemon.service   # opcional
+#
+# Usuario (sin root):
+#   systemctl --user enable --now pipewire.socket pipewire-pulse.socket wireplumber.service
+#
+# xdg-desktop-portal y xdg-desktop-portal-hyprland se activan por D-Bus al
+# iniciar la sesión Hyprland; no necesitan enable manual.

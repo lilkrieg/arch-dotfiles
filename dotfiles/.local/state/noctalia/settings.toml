@@ -1,0 +1,242 @@
+config_version = 20
+
+[accessibility]
+ui_scale = 0.95000000670552254
+
+[bar.default]
+background_opacity = 0.88999998010694981
+border_width = 1.0
+capsule_radius = 0
+capsule_thickness = 0.10000000149011612
+enabled = false
+end = [ "network", "bluetooth", "volume", "session" ]
+hover_highlight = false
+margin_edge = 3
+margin_ends = 505
+padding = 6
+position = "bottom"
+radius = 0
+shadow = false
+start = [ "wallpaper", "workspaces" ]
+thickness = 24
+
+    [bar.default.monitor.DP-1]
+    end = [ "tray", "volume", "bluetooth", "session" ]
+    scale = 1.0500000081956387
+    start = [ "wallpaper", "workspaces" ]
+
+    [bar.default.monitor.HDMI-A-1]
+    enabled = false
+
+[battery.device."/org/freedesktop/UPower/devices/battery_hidpp_battery_0"]
+warning_threshold = 20
+
+[brightness]
+minimum_brightness = 0.29999999329447746
+
+[control_center]
+hidden_tabs = [ "audio", "power", "notifications", "screen-time" ]
+show_avatar_border = false
+show_session_button = false
+show_shortcut_labels = false
+
+[desktop_widgets]
+enabled = false
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = false
+schema_version = 2
+widget_order = [ "lockscreen-login-box@HDMI-A-1", "lockscreen-login-box@DP-1", "lockscreen-login-box@DP-2" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-1"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@DP-2"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 960.0
+    cy = 898.0
+    output = "DP-2"
+    placement_height = 1080.0
+    placement_width = 1920.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@DP-2".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1"]
+    box_height = 196.0
+    box_width = 810.0
+    cx = 540.0
+    cy = 1738.0
+    output = "HDMI-A-1"
+    placement_height = 1920.0
+    placement_width = 1080.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@HDMI-A-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_media_controls = true
+        show_password_reveal = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[notification]
+collapse_on_dismiss = false
+enable_daemon = false
+show_actions = false
+show_app_name = false
+
+[osd]
+background_opacity = 0.99999997764825821
+offset_x = 17
+offset_y = 4
+position = "bottom_center"
+position_vertical = "center_left"
+scale = 0.95000000670552254
+
+    [osd.kinds]
+    caffeine = false
+    dnd = false
+    keyboard_layout = false
+    lock_keys = false
+    media = false
+    nightlight = false
+    power_profile = false
+
+[shell]
+avatar_path = "@HOME@/Pictures/Wallpapersf/wallhaven-6l75xq.jpg"
+corner_radius_scale = 0.0
+font_family = "PxPlus IBM VGA8"
+telemetry_enabled = true
+
+    [shell.panel]
+    clipboard_position = "auto"
+    control_center_placement = "floating"
+    launcher_position = "bottom_left"
+    open_near_click_wallpaper = true
+    polkit_position = "auto"
+    wallpaper_placement = "floating"
+
+    [shell.shadow]
+    alpha = 0.0
+
+[theme]
+mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "m3-content"
+
+    [theme.templates]
+    builtin_ids = [ "btop", "cava", "emacs", "gtk3", "gtk4", "hyprland", "kcolorscheme", "kitty", "qt", "sway" ]
+    community_ids = [
+        "opencode",
+        "spicetify",
+        "tauon",
+        "telegram",
+        "gimp",
+        "lazyvim",
+        "neovim",
+        "rofi",
+        "bat",
+        "konsole",
+        "lazygit",
+        "starship"
+    ]
+
+[wallpaper]
+directory = "@HOME@/Pictures/Wallpapersf"
+transition = []
+
+    [wallpaper.default]
+    path = "@HOME@/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+
+    [wallpaper.last]
+    path = "@HOME@/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+
+    [wallpaper.monitors.DP-1]
+    path = "@HOME@/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+
+    [wallpaper.monitors.HDMI-A-1]
+    path = "@HOME@/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "@HOME@/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+    theme_mode = "dark"
+    wallpaper_scheme = "m3-content"
+
+[widget.network]
+show_label = false
+
+[widget.volume]
+show_label = false
+
+[widget.wallpaper]
+glyph = "zodiac-libra"
+
+[widget.workspaces]
+hide_when_empty = true
+labels_only_when_occupied = true
+style = "minimal"

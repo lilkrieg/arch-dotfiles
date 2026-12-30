@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+# Inicia swaybg con el último wallpaper elegido o con el wallpaper activo incluido.
+set -euo pipefail
+
+state="${XDG_STATE_HOME:-$HOME/.local/state}/theme/wallpaper"
+wall=""
+
+if [ -r "$state" ]; then
+  wall="$(cat "$state")"
+fi
+
+if [ -z "$wall" ] || [ ! -f "$wall" ]; then
+  wall="$HOME/Pictures/Wallpapersf/jeremy-hynes-_RnbxS6vUb8-unsplash.jpg"
+fi
+
+if [ ! -f "$wall" ]; then
+  echo "no se encontró el wallpaper: $wall (vuelve a ejecutar install.sh)" >&2
+  exit 1
+fi
+
+exec swaybg -i "$wall" -m fill
